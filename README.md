@@ -1,6 +1,9 @@
 phoria.js
 =========
 
+phoria.js has been replaced by phoria2! A rewrite for WebGL 2 - with physically based materials, shadows, 3D charts, labels, picking, particles and glTF models - with the same aim of simple 3D for the web. Check it out! https://github.com/kevinroast/phoria2
+
+
 JavaScript library for simple 3D graphics on a canvas 2D renderer. It does not use WebGL.
 
 Works on any device that can display HTML5 Canvas - so all modern browsers and including iOS and Android.
